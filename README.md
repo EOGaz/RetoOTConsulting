@@ -61,6 +61,12 @@ Aplicación en Firebase con **7 agentes de IA** (Gemini en Vertex AI) que trabaj
 
 Instrucciones de instalación y despliegue en [`agentes/README.md`](agentes/README.md).
 
+La página de Indicadores incluye además **Proyectos con clientes**: consultores, horas por consultor, a cuánto se vendió, costo de personal y margen de cada proyecto (lo que aún no se captura aparece rayado).
+
+### Modelo dimensional y Power BI · [`powerbi/`](powerbi)
+
+[`modelo_estrella.py`](src/modelo_estrella.py) arma el modelo dimensional de Kimball a partir de la base acondicionada y lo exporta a SQL Server, MySQL, PostgreSQL o CSV. En [`powerbi/`](powerbi) están las medidas DAX, los scripts para cargar la base en Windows y la guía paso a paso ([`LEEME.html`](powerbi/LEEME.html) y [`GUIA_PowerBI.md`](powerbi/GUIA_PowerBI.md)).
+
 ## Estructura del repositorio
 
 ```
@@ -71,6 +77,7 @@ RetoOTConsulting/
 ├── src/          pipeline de acondicionamiento e indicadores SQL
 ├── tablero/      tablero de RH (React + Tailwind)
 ├── agentes/      sistema de agentes en Firebase
+├── powerbi/      medidas DAX, carga de la base y guía de Power BI
 ├── img/          imágenes del proyecto
 ├── CLAUDE.md     contexto del reto: reglas, métodos y fórmulas
 └── .mcp.json     servidor MCP de los agentes
