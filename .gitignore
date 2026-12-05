@@ -16,3 +16,8 @@ tablero/dist/
 agentes/web/dist/
 agentes/.firebase/
 *.local
+
+# Datos del socio formador: no se versionan
+datos/*.xlsx
+datos/*.xls
+datos/*.csv
